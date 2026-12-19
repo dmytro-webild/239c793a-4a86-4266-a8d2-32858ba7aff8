@@ -524,7 +524,7 @@ export default function HomePage() {
       <div id="contact" data-webild-section="ContactFluidForm" data-webild-section-id="ContactFluidForm-1" data-section="contact">
         <ContactFluidForm
           tag="Start Project"
-          title="Build You Website-Expand Your Business "
+          title="Build You Website-Expand Your Business"
           mutedTitle="web project"
           phone="817-565-7275"
           nameLabel="Your Name"
