@@ -36,6 +36,7 @@ export default function Layout() {
         <FooterSubscribeWordmark
           brand="Olive Digital"
           logoSrc="https://storage.googleapis.com/webild/users/user_3NfkjCMDh84sHEDJ6xYFImC7sCZ/uploaded-1797649154869-azdm0xq3.png"
+          bottomImageSrc="https://storage.googleapis.com/webild/users/user_3NfkjCMDh84sHEDJ6xYFImC7sCZ/uploaded-1797653110060-5e16gtam.png"
           phone="817-565-7275"
           description="High-performance website construction and scalable web solutions engineered for business growth."
           subscribe={{
