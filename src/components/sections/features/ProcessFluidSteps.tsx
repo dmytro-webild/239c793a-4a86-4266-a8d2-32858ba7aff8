@@ -84,19 +84,19 @@ type Motion = { play: boolean; loop: boolean; delay: number };
 
 const DEFAULT_ITEMS: Step[] = [
   {
-    title: "Connect your tools",
-    description: "Link the apps your team already uses in a few clicks. Everything syncs in the background from day one.",
-    ui: { kind: "connect", sources: [{ label: "Email", icon: "mail" }, { label: "Calendar", icon: "calendar" }, { label: "Docs", icon: "file" }] },
+    title: "1. Discover & Map Your Vision",
+    description: "We start by learning about your business goals and ideas. You decide how you want your website to work, and we outline a tailored plan to make it happen.",
+    ui: { kind: "connect", sources: [{ label: "Your Ideas", icon: "chat" }, { label: "Business Goals", icon: "file" }, { label: "Custom Features", icon: "folder" }] },
   },
   {
-    title: "See what matters",
-    description: "Every task and request is ranked by impact, so the work that matters most sits at the top of the list.",
-    ui: { kind: "ranked", title: "Top priorities", badge: "Today", rows: [{ label: "Client follow-up", value: 0.9 }, { label: "Team review", value: 0.65 }, { label: "Weekly report", value: 0.4 }] },
+    title: "2. Collaborate & Perfect the Concept",
+    description: "We work directly with you to refine your ideas, ensuring every page and feature matches your vision before we build.",
+    ui: { kind: "approve", title: "Idea Refinement", badge: "Collaborative", lines: 3, primary: "Perfect Vision", secondary: "Feedback" },
   },
   {
-    title: "Act in one place",
-    description: "Approve drafted replies, updates and reports in one view, then get back to the work that counts.",
-    ui: { kind: "approve", title: "Draft ready", badge: "just now", lines: 3, primary: "Approve & send", secondary: "Edit" },
+    title: "3. Full Control & Seamless Launch",
+    description: "You have complete control over every feature, layout choice, and workflow. Once approved, we launch your site and support your growth.",
+    ui: { kind: "ranked", title: "Your Control", badge: "Full Power", rows: [{ label: "Tailored design & features", value: 0.95 }, { label: "Custom user workflows", value: 0.9 }, { label: "Flexible management", value: 0.85 }] },
   },
 ];
 
@@ -831,10 +831,10 @@ const StepCard = ({ step, index }: { step: Step; index: number }) => {
 };
 
 export default function ProcessFluidSteps({
-  tag = "How it works",
-  title = "From scattered to sorted in three steps.",
-  mutedTitle = "in three steps.",
-  description = "Plugs into the tools your team already uses, learns what matters and turns it into a clear plan for the day.",
+  tag = "Our Approach",
+  title = "Building Your Website Together Step by Step",
+  mutedTitle = "Step by Step",
+  description = "We work directly with you to perfect your vision. From initial ideas to the final launch, you have full control over how you want your website to work for your business.",
   primaryButton,
   items = DEFAULT_ITEMS,
   className,
