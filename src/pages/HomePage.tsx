@@ -10,7 +10,7 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroFluidDashboard" data-webild-section-id="HeroFluidDashboard-1" data-section="hero">
         <HeroFluidDashboard
           tag="Building Digital Excellence"
-          title="Digital excellence for modern web platforms."
+          title="Digital excellence for modern websites."
           mutedTitle="for modern web platforms."
           description="We architect, design, and build custom web solutions that elevate your brand identity and convert visitors into clients."
           primaryButton={{
