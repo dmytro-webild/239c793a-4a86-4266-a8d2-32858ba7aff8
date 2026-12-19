@@ -496,10 +496,6 @@ export default function HomePage() {
               answer: "Yes, we provide flexible support packages to ensure your site remains secure, updated, and performing optimally."
             },
             {
-              question: "Can you work with existing tech stacks?",
-              answer: "Absolutely. We are experienced in migrating and modernizing legacy codebases."
-            },
-            {
               question: "Do you build custom responsive designs?",
               answer: "Every website we build at Olive Digital is custom tailored to your brand, fully responsive, and engineered for high performance."
             },
