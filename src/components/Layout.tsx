@@ -103,20 +103,7 @@ export default function Layout() {
               ]
             }
           ]}
-          socials={[
-            {
-              text: "LinkedIn",
-              href: "#"
-            },
-            {
-              text: "X / Twitter",
-              href: "#"
-            },
-            {
-              text: "GitHub",
-              href: "#"
-            }
-          ]}
+          socials={[]}
           copyright="© 2026 Olive Digital. All rights reserved."
           successText="Subscribed successfully"
           sendingText="Sending..."
