@@ -400,6 +400,10 @@ export default function HomePage() {
               answer: "Yes, we provide flexible support packages to ensure your site remains secure, updated, and performing optimally."
             },
             {
+              question: "Can I update my wesbite after it is built?",
+              answer: "Absolutely! You can manage your own website or let Olive Digital handle updates for you. We offer flexible maintenance options to keep your website up to date as your business grows."
+            },
+            {
               question: "Do you build custom responsive designs?",
               answer: "Every website we build at Olive Digital is custom tailored to your brand, fully responsive, and engineered for high performance."
             },
