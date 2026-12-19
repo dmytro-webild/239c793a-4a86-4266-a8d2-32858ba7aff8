@@ -524,13 +524,13 @@ export default function HomePage() {
       <div id="contact" data-webild-section="ContactFluidForm" data-webild-section-id="ContactFluidForm-1" data-section="contact">
         <ContactFluidForm
           tag="Start Project"
-          title="Build your next web project"
+          title="Build You Website-Expand Your Business"
           mutedTitle="web project"
           phone="817-565-7275"
           nameLabel="Your Name"
           emailLabel="Work Email"
           companyLabel="Company Name"
-          messageLabel="Project Details"
+          messageLabel="Website Details "
           submitText="Send Inquiry"
           variant="calendar"
           avatars={[
