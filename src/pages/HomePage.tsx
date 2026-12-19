@@ -24,7 +24,7 @@ export default function HomePage() {
           variant="board"
           dashboard={{
             appName: "Olive Digital",
-            logoSrc: "https://storage.googleapis.com/webild/users/user_3NfkjCMDh84sHEDJ6xYFImC7sCZ/uploaded-1797648743480-6gvrzwfl.png",
+            logoSrc: "https://storage.googleapis.com/webild/users/user_3NfkjCMDh84sHEDJ6xYFImC7sCZ/uploaded-1797649154869-azdm0xq3.png",
             menuLabel: "Menu",
             navItems: [
               {
