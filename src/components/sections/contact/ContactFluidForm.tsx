@@ -3,7 +3,7 @@ import { motion, useInView, useReducedMotion, useScroll, useTransform } from "mo
 import ButtonExpand from "@/components/buttons/ButtonExpand";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import { Sparkle } from "lucide-react";
+import { Sparkle, Phone } from "lucide-react";
 import FluidPanel from "@/components/kit/FluidPanel";
 import MutedAccentTitle from "@/components/kit/MutedAccentTitle";
 import { useImageReady, useKitMotion } from "@/components/kit/kitMotion";
@@ -28,6 +28,7 @@ type ContactFluidFormProps = {
   variant?: "reply" | "calendar" | "status";
   avatars?: Avatar[];
   note?: string;
+  phone?: string;
   calendar?: Calendar;
   status?: Status;
   imageSrc?: string;
@@ -67,6 +68,7 @@ const ContactFluidForm = ({
   variant = "reply",
   avatars = DEFAULT_AVATARS,
   note = "Replies in under 2 hours",
+  phone = "817-565-7275",
   calendar = {},
   status = {},
   imageSrc,
@@ -123,6 +125,20 @@ const ContactFluidForm = ({
             <ButtonExpand type="submit" disabled={form.sent || form.sending} variant="primary" className="w-full">
               {form.sent ? successText : form.sending ? sendingText : form.failed ? errorText : submitText}
             </ButtonExpand>
+            {phone && (
+              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border/70 pt-4 text-[length:var(--text-small)] text-muted-foreground">
+                <span className="flex items-center gap-2">
+                  <Phone size={14} className="text-foreground shrink-0" />
+                  <span>Or call us directly:</span>
+                </span>
+                <a
+                  href={`tel:${phone.replace(/[^\d+]/g, "")}`}
+                  className="font-medium text-foreground hover:underline transition-colors"
+                >
+                  {phone}
+                </a>
+              </div>
+            )}
           </motion.form>
           <motion.div
             ref={mediaRef}

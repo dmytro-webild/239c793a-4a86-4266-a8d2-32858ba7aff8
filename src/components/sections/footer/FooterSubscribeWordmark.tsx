@@ -3,6 +3,7 @@ import { motion, useReducedMotion, useScroll, useTransform } from "motion/react"
 import ButtonExpand from "@/components/buttons/ButtonExpand";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import { useSiteForm } from "@/components/kit/submitForm";
+import { Phone } from "lucide-react";
 
 type Link = { text: string; href: string };
 type Column = { title: string; links: Link[] };
@@ -11,6 +12,7 @@ type FooterSubscribeWordmarkProps = {
   brand?: string;
   logoSrc?: string;
   description?: string;
+  phone?: string;
   subscribe?: { placeholder?: string; button?: string };
   successText?: string;
   sendingText?: string;
@@ -32,6 +34,7 @@ export default function FooterSubscribeWordmark({
   brand = "Veyra",
   logoSrc,
   description = "One calm view of your money, built for small teams.",
+  phone = "817-565-7275",
   subscribe = { placeholder: "you@company.com", button: "Subscribe" },
   successText = "Subscribed",
   sendingText = "Sending...",
@@ -83,6 +86,18 @@ export default function FooterSubscribeWordmark({
               )}
             </a>
             {description && <p className="mt-5 text-balance text-[length:var(--text-body)] leading-[1.55] text-muted-foreground">{description}</p>}
+            {phone && (
+              <div className="mt-3 flex items-center gap-2 text-[length:var(--text-small)] text-muted-foreground">
+                <Phone size={14} className="shrink-0 text-foreground" />
+                <span>Call us:</span>
+                <a
+                  href={`tel:${phone.replace(/[^\d+]/g, "")}`}
+                  className="font-medium text-foreground hover:underline transition-colors"
+                >
+                  {phone}
+                </a>
+              </div>
+            )}
             <form onSubmit={form.onSubmit} className="mt-6 flex h-11 w-full max-w-[22rem] overflow-hidden rounded-lg border border-border bg-card">
               {form.honeypot}
               <input

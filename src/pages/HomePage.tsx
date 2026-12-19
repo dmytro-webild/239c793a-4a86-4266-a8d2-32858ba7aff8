@@ -157,11 +157,11 @@ export default function HomePage() {
             },
             promo: {
               title: "Ready to launch?",
-              text: "Book a technical web consultation today.",
+              text: "Book a technical web consultation or call us directly at 817-565-7275.",
               progress: 0.95,
               button: {
-                text: "Contact Us",
-                href: "#contact"
+                text: "Call 817-565-7275",
+                href: "tel:817-565-7275"
               }
             }
           }}
@@ -510,10 +510,10 @@ export default function HomePage() {
           ]}
           contactCard={{
             title: "Have more questions?",
-            description: "Get in touch with Olive Digital for custom project inquiries.",
+            description: "Get in touch with Olive Digital for custom project inquiries or call us directly at 817-565-7275.",
             button: {
-              text: "Contact Us",
-              href: "#contact"
+              text: "Call 817-565-7275",
+              href: "tel:817-565-7275"
             },
             imageSrc: "https://img.b2bpic.net/free-photo/programming-language-code-editor-software-ui-computer-display_482257-124942.jpg",
             imageAlt: "Programming language code editor software UI on computer display"
@@ -526,6 +526,7 @@ export default function HomePage() {
           tag="Start Project"
           title="Build your next web project"
           mutedTitle="web project"
+          phone="817-565-7275"
           nameLabel="Your Name"
           emailLabel="Work Email"
           companyLabel="Company Name"

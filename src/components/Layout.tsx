@@ -35,8 +35,8 @@ export default function Layout() {
             href: "#contact"
           }}
           secondaryButton={{
-            text: "Get in Touch",
-            href: "#contact"
+            text: "Call 817-565-7275",
+            href: "tel:817-565-7275"
           }}
         />
       </header>
@@ -46,6 +46,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterSubscribeWordmark
           brand="Olive Digital"
+          phone="817-565-7275"
           description="High-performance website construction and scalable web solutions engineered for business growth."
           subscribe={{
             placeholder: "Enter your work email",
@@ -89,8 +90,8 @@ export default function Layout() {
                   href: "#faq"
                 },
                 {
-                  text: "Start a Project",
-                  href: "#contact"
+                  text: "Call 817-565-7275",
+                  href: "tel:817-565-7275"
                 }
               ]
             },
