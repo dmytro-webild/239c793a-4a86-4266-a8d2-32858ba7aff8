@@ -23,6 +23,7 @@ type FaqStickyAccordionProps = {
 
 const defaultItems: FaqItem[] = [
   { question: "Why choose a website?", answer: "A custom website establishes your brand's credibility, operates 24/7 to capture leads, and gives you complete control over your digital presence and customer experience." },
+  { question: "Can I update my wesbite after it is built?", answer: "Absolutely! You can manage your own website or let Olive Digital handle updates for you. We offer flexible maintenance options to keep your website up to date as your business grows." },
   { question: "How long does setup take?", answer: "Most teams connect their bank and payment accounts in under ten minutes. Veyra imports the last twelve months so your reports are ready on day one." },
   { question: "Which banks and tools do you support?", answer: "Over 2,000 banks through open banking, plus Stripe, PayPal, Wise, QuickBooks, Xero and Google Sheets. New connections ship every month." },
   { question: "Is my financial data safe?", answer: "Data is encrypted in transit and at rest, stored in the EU, and access is read-only. We never move money without your approval." },
