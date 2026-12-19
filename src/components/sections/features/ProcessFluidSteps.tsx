@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
+import ButtonExpand from "@/components/buttons/ButtonExpand";
 import { motion, useInView, useReducedMotion, useScroll, useTransform } from "motion/react";
 import {
-  ArrowRight,
   Bell,
   Calendar,
   Check,
@@ -870,10 +870,9 @@ export default function ProcessFluidSteps({
               )}
               {primaryButton && (
                 <motion.div {...follow(0.18)} className="mt-6">
-                  <a href={primaryButton.href} className="btn-primary">
+                  <ButtonExpand href={primaryButton.href} variant="primary">
                     {primaryButton.text}
-                    <ArrowRight aria-hidden="true" size={14} />
-                  </a>
+                  </ButtonExpand>
                 </motion.div>
               )}
             </div>

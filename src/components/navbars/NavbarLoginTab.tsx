@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import ButtonExpand from "@/components/buttons/ButtonExpand";
 import { AnimatePresence, animate, motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll } from "motion/react";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import useMenuDialog from "@/components/kit/useMenuDialog";
@@ -88,14 +89,14 @@ export default function NavbarLoginTab({
             </a>
             <div className="ml-auto flex shrink-0 items-center gap-2">
               {secondaryButton && (
-                <a href={secondaryButton.href} className="btn-secondary hidden lg:inline-flex">
-                  <p>{secondaryButton.text}</p>
-                </a>
+                <ButtonExpand href={secondaryButton.href} variant="secondary" className="hidden lg:inline-flex">
+                  {secondaryButton.text}
+                </ButtonExpand>
               )}
               {primaryButton && (
-                <a href={primaryButton.href} className="btn-primary hidden lg:inline-flex">
-                  <p>{primaryButton.text}</p>
-                </a>
+                <ButtonExpand href={primaryButton.href} variant="primary" className="hidden lg:inline-flex">
+                  {primaryButton.text}
+                </ButtonExpand>
               )}
               <button
                 type="button"
@@ -150,14 +151,14 @@ export default function NavbarLoginTab({
                 className="mt-8 grid gap-2"
               >
                 {primaryButton && (
-                  <a href={primaryButton.href} onClick={() => setOpen(false)} className="btn-primary w-full">
-                    <p>{primaryButton.text}</p>
-                  </a>
+                  <ButtonExpand href={primaryButton.href} onClick={() => setOpen(false)} variant="primary" className="w-full">
+                    {primaryButton.text}
+                  </ButtonExpand>
                 )}
                 {secondaryButton && (
-                  <a href={secondaryButton.href} onClick={() => setOpen(false)} className="btn-secondary w-full">
-                    <p>{secondaryButton.text}</p>
-                  </a>
+                  <ButtonExpand href={secondaryButton.href} onClick={() => setOpen(false)} variant="secondary" className="w-full">
+                    {secondaryButton.text}
+                  </ButtonExpand>
                 )}
               </motion.div>
             )}

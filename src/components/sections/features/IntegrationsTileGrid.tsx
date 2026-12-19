@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from "motion/react";
+import ButtonExpand from "@/components/buttons/ButtonExpand";
 import {
   ArrowLeftRight,
-  ArrowRight,
   BarChart3,
   BookOpen,
   Calendar,
@@ -117,10 +117,9 @@ export default function IntegrationsTileGrid({
               )}
               {button && (
                 <motion.div {...rise(0.18)} className="mt-6">
-                  <a href={button.href} className="btn-primary">
+                  <ButtonExpand href={button.href} variant="primary">
                     {button.text}
-                    <ArrowRight size={14} aria-hidden="true" />
-                  </a>
+                  </ButtonExpand>
                 </motion.div>
               )}
             </div>
