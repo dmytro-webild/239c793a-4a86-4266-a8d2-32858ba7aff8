@@ -528,7 +528,7 @@ export default function HomePage() {
           mutedTitle="web project"
           phone="817-565-7275"
           nameLabel="Your Name"
-          emailLabel="Work Email"
+          emailLabel="Email"
           companyLabel="Company Name"
           messageLabel="Website Details "
           submitText="Send Inquiry"
