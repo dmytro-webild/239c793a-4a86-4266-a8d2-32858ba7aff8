@@ -170,134 +170,109 @@ export default function HomePage() {
       <div id="process" data-webild-section="ProcessFluidSteps" data-webild-section-id="ProcessFluidSteps-1" data-section="process">
         <ProcessFluidSteps
           tag="Our Approach"
-          title="How a Custom Website Works for Your Business"
-          mutedTitle="for Your Business"
-          description="A custom website isn't just a static digital brochure. It acts as your 24/7 sales engine—attracting local traffic, building client trust, and capturing high-intent leads."
+          title="Building Your Website Together Step by Step"
+          mutedTitle="Step by Step"
+          description="We work directly with you to perfect your vision. From initial ideas to the final launch, you have full control over how you want your website to work for your business."
           items={[
             {
-              title: "24/7 Digital Storefront & Credibility",
-              description: "Your website works around the clock, providing prospective clients with clear answers, service details, and immediate confidence when searching for your business online.",
+              title: "1. Discover & Map Your Vision",
+              description: "We start by learning about your business goals and ideas. You decide how you want your website to work, and we outline a tailored plan to make it happen.",
               ui: {
                 kind: "connect",
                 variant: "hub",
                 sources: [
                   {
-                    label: "Google Search",
-                    icon: "cloud"
+                    label: "Your Ideas",
+                    icon: "chat"
                   },
                   {
-                    label: "Brand Trust",
+                    label: "Business Goals",
                     icon: "file"
                   },
                   {
-                    label: "Local Traffic",
-                    icon: "users"
+                    label: "Custom Features",
+                    icon: "folder"
                   }
                 ]
               }
             },
             {
-              title: "Seamless Lead & Inquiry Capture",
-              description: "Turn passive website visitors into active leads through easy-to-use contact forms, direct click-to-call links, and frictionless call-to-action buttons.",
+              title: "2. Collaborate & Perfect the Concept",
+              description: "We work closely with you to refine every detail of your site's structure, layout, and content so your original idea is perfected before building.",
               ui: {
                 kind: "approve",
                 variant: "chat",
-                title: "New Customer Inquiry",
-                badge: "Instant",
-                tasks: [
-                  "Inquiry submitted",
-                  "Details captured",
-                  "Team notified"
+                title: "Refining Your Idea",
+                badge: "Collaborative",
+                messages: [
+                  "What key features do you want visitors to see first?",
+                  "We customize every section to fit your exact goals."
                 ],
-                primary: "View Inquiry",
-                secondary: "Respond"
+                primary: "Perfect Vision",
+                secondary: "Feedback"
               }
             },
             {
-              title: "Highlighting Proof & Customer Reviews",
-              description: "Showcase completed projects, glowing customer reviews, and key service offerings to show clients exactly why they should choose you.",
+              title: "3. You Control the Functionality",
+              description: "You have complete control over how your site functions—whether that means instant lead forms, interactive showcases, click-to-call links, or customized booking workflows.",
               ui: {
                 kind: "ranked",
                 variant: "list",
-                title: "Trust Drivers",
-                badge: "Impact",
+                title: "Your Choices",
+                badge: "Full Control",
                 rows: [
                   {
-                    label: "Customer reviews & proof",
+                    label: "Tailored layout & styling",
                     value: 0.98
                   },
                   {
-                    label: "Portfolio & results",
+                    label: "Custom lead & contact flows",
                     value: 0.94
                   },
                   {
-                    label: "Clear service details",
-                    value: 0.89
+                    label: "Mobile & speed optimization",
+                    value: 0.91
                   }
                 ]
               }
             },
             {
-              title: "Automating Inquiry Routing & Sync",
-              description: "Submissions flow directly into your inbox or CRM, saving time on admin work so you can focus on serving your clients.",
+              title: "4. Build & Fine-Tune Together",
+              description: "As we build your site, we share progress updates so you can review and request tweaks, ensuring the finished website looks and operates exactly as you envisioned.",
+              ui: {
+                kind: "approve",
+                variant: "checklist",
+                title: "Build & Review",
+                badge: "In Sync",
+                tasks: [
+                  "Custom design & layout build",
+                  "Interactive feature setup",
+                  "Client review & final refinements"
+                ],
+                primary: "Review Build",
+                secondary: "Approved"
+              }
+            },
+            {
+              title: "5. Launch & Empower Your Business",
+              description: "Once everything is approved, we launch your fast, secure website. You retain full control and ongoing support so your site easily adapts as your business grows.",
               ui: {
                 kind: "connect",
                 variant: "hub",
                 sources: [
                   {
-                    label: "Form Submissions",
-                    icon: "inbox"
+                    label: "Live Site Launch",
+                    icon: "cloud"
                   },
                   {
-                    label: "Direct Email",
-                    icon: "mail"
+                    label: "High Performance",
+                    icon: "database"
                   },
                   {
-                    label: "Calendar Booking",
-                    icon: "calendar"
+                    label: "Full Control",
+                    icon: "users"
                   }
                 ]
-              }
-            },
-            {
-              title: "Optimized Speed & Mobile Experience",
-              description: "Fast loading and responsive layout ensure visitors stay on your site and convert into paying customers.",
-              ui: {
-                kind: "ranked",
-                variant: "list",
-                title: "Mobile Performance",
-                badge: "Live Score",
-                rows: [
-                  {
-                    label: "Mobile responsiveness",
-                    value: 0.99
-                  },
-                  {
-                    label: "Page load speed",
-                    value: 0.96
-                  },
-                  {
-                    label: "SEO visibility",
-                    value: 0.94
-                  }
-                ]
-              }
-            },
-            {
-              title: "Managed Updates & Stress-Free Hosting",
-              description: "Continuous hosting management, security updates, and flexible content edits mean your website keeps performing as your business scales.",
-              ui: {
-                kind: "approve",
-                variant: "checklist",
-                title: "Managed Platform",
-                badge: "Active",
-                tasks: [
-                  "Secure SSL & Hosting",
-                  "Routine performance check",
-                  "On-demand content edits"
-                ],
-                primary: "System Online",
-                secondary: "Details"
               }
             }
           ]}
