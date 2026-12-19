@@ -483,13 +483,13 @@ export default function HomePage() {
       <div id="faq" data-webild-section="FaqStickyAccordion" data-webild-section-id="FaqStickyAccordion-1" data-section="faq">
         <FaqStickyAccordion
           label="Help Center"
-          title="Common Questions"
+          title="FAQ's"
           mutedTitle="About Our Process"
           description="Quick answers to help you understand our website construction process and technical workflow."
           items={[
             {
               question: "Why choose a website?",
-              answer: "A custom website establishes your brand's credibility, operates 24/7 to capture leads, and gives you complete control over your digital presence and customer experience."
+              answer: "While Facebook is a great tool, not everyone uses it. A website makes your business accessible to anyone with an internet connection, builds credibility, and helps turn more visitors into customers."
             },
             {
               question: "How long does a typical build take?",
