@@ -18,10 +18,6 @@ export default function Layout() {
               href: "#integrations"
             },
             {
-              name: "Testimonials",
-              href: "#testimonial"
-            },
-            {
               name: "FAQ",
               href: "#faq"
             }
@@ -72,10 +68,6 @@ export default function Layout() {
                 {
                   text: "About Olive Digital",
                   href: "#hero"
-                },
-                {
-                  text: "Client Testimonials",
-                  href: "#testimonial"
                 },
                 {
                   text: "Common Questions",

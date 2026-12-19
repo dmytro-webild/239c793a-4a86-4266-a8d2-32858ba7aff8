@@ -1,7 +1,6 @@
 import HeroFluidDashboard from "@/components/sections/hero/HeroFluidDashboard";
 import ProcessFluidSteps from "@/components/sections/features/ProcessFluidSteps";
 import IntegrationsTileGrid from "@/components/sections/features/IntegrationsTileGrid";
-import TestimonialGlassSlider from "@/components/sections/testimonial/TestimonialGlassSlider";
 import FaqStickyAccordion from "@/components/sections/faq/FaqStickyAccordion";
 import ContactFluidForm from "@/components/sections/contact/ContactFluidForm";
 
@@ -375,57 +374,6 @@ export default function HomePage() {
               name: "AI Interface",
               category: "Interactive App",
               icon: "Zap"
-            }
-          ]}
-        />
-      </div>
-
-      <div id="testimonial" data-webild-section="TestimonialGlassSlider" data-webild-section-id="TestimonialGlassSlider-1" data-section="testimonial">
-        <TestimonialGlassSlider
-          label="Testimonials"
-          title="Voices of Success in Web Development"
-          mutedTitle="in Web Development"
-          description="What our clients are saying about our web construction services."
-          items={[
-            {
-              quote: "Olive Digital completely rebuilt our platform. Our load speeds dropped by 60% and lead inquiries increased immediately after launch.",
-              name: "Sarah M.",
-              role: "CEO, TechVantage",
-              metric: "+45% Lift",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-businesswoman-smiling-while-talking-telephone-office_23-2147943661.jpg",
-              imageAlt: "Young businesswoman smiling while talking on telephone in the office"
-            },
-            {
-              quote: "The website construction process was seamless. They turned our complex specs into a fast, minimalist web application.",
-              name: "David C.",
-              role: "Manager, CreativeOps",
-              metric: "150+ Built",
-              imageSrc: "https://img.b2bpic.net/free-photo/serious-pensive-mature-business-man-wearing-shirt-glasses-sitting-office-cafe-looking-camera_74855-10395.jpg",
-              imageAlt: "Serious pensive mature business man wearing shirt and glasses, sitting in office cafe, looking at camera"
-            },
-            {
-              quote: "High-performance architecture and clean codebase. Olive Digital engineered a solution that scaled perfectly with our server workload.",
-              name: "Elena R.",
-              role: "CTO, DataFlow",
-              metric: "98% Retained",
-              imageSrc: "https://img.b2bpic.net/free-photo/busy-african-american-female-entrepreneur-working-wireless-technology-office_637285-12963.jpg",
-              imageAlt: "Busy African American female entrepreneur working on wireless technology in the office"
-            },
-            {
-              quote: "Our old website was slow and lost customers. The new custom build doubled our conversion rate within two months.",
-              name: "Mark W.",
-              role: "Director, GrowthCo",
-              metric: "2x Growth",
-              imageSrc: "https://img.b2bpic.net/free-photo/man-portrait-posing-loft-modern-space_158595-5362.jpg",
-              imageAlt: "Man portrait posing in a loft modern space"
-            },
-            {
-              quote: "From initial design wireframes to production deployment, Olive Digital delivered exceptional web craftsmanship on time.",
-              name: "Jessica Brooks",
-              role: "Founder, StartupX",
-              metric: "100% On-Time",
-              imageSrc: "https://img.b2bpic.net/free-photo/female-logo-designer-working-her-office_23-2149119229.jpg",
-              imageAlt: "Female logo designer working in her office"
             }
           ]}
         />
