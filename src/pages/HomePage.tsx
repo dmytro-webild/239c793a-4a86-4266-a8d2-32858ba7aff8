@@ -1,7 +1,6 @@
 import HeroFluidDashboard from "@/components/sections/hero/HeroFluidDashboard";
 import ProcessFluidSteps from "@/components/sections/features/ProcessFluidSteps";
 import IntegrationsTileGrid from "@/components/sections/features/IntegrationsTileGrid";
-import MetricsSparkTiles from "@/components/sections/metrics/MetricsSparkTiles";
 import TestimonialGlassSlider from "@/components/sections/testimonial/TestimonialGlassSlider";
 import FaqStickyAccordion from "@/components/sections/faq/FaqStickyAccordion";
 import ContactFluidForm from "@/components/sections/contact/ContactFluidForm";
@@ -378,54 +377,6 @@ export default function HomePage() {
               icon: "Zap"
             }
           ]}
-        />
-      </div>
-
-      <div id="metrics" data-webild-section="MetricsSparkTiles" data-webild-section-id="MetricsSparkTiles-1" data-section="metrics">
-        <MetricsSparkTiles
-          tag="Success Metrics"
-          title="Proven Performance for Digital Brands"
-          mutedTitle="for Digital Brands"
-          description="We measure our success by the growth of our partners."
-          items={[
-            {
-              value: 150,
-              suffix: "+",
-              label: "Projects Delivered"
-            },
-            {
-              value: 45,
-              suffix: "%",
-              label: "Avg Conversion Lift"
-            },
-            {
-              value: 98,
-              suffix: "%",
-              label: "Client Retention Rate"
-            },
-            {
-              value: 100,
-              suffix: "%",
-              label: "On-Time Code Delivery"
-            }
-          ]}
-          feature={{
-            variant: "ring",
-            label: "Average Lighthouse Score",
-            value: 99,
-            suffix: "/100",
-            delta: "+32%",
-            points: [
-              70,
-              76,
-              82,
-              87,
-              91,
-              95,
-              97,
-              99
-            ]
-          }}
         />
       </div>
 

@@ -18,10 +18,6 @@ export default function Layout() {
               href: "#integrations"
             },
             {
-              name: "Performance",
-              href: "#metrics"
-            },
-            {
               name: "Testimonials",
               href: "#testimonial"
             },
@@ -63,10 +59,6 @@ export default function Layout() {
                 {
                   text: "Selected Works",
                   href: "#integrations"
-                },
-                {
-                  text: "Proven Performance",
-                  href: "#metrics"
                 },
                 {
                   text: "Strategy & Architecture",
