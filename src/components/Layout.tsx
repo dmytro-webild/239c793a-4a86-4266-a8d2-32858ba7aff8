@@ -8,6 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarLoginTab
           brand="Olive Digital"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NfkjCMDh84sHEDJ6xYFImC7sCZ/uploaded-1797648743480-6gvrzwfl.png"
           navItems={[
             {
               name: "Process",
@@ -38,6 +39,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterSubscribeWordmark
           brand="Olive Digital"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NfkjCMDh84sHEDJ6xYFImC7sCZ/uploaded-1797648743480-6gvrzwfl.png"
           phone="817-565-7275"
           description="High-performance website construction and scalable web solutions engineered for business growth."
           subscribe={{

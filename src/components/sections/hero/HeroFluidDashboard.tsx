@@ -40,6 +40,7 @@ type Series = { label: string; points: number[] };
 
 type Dashboard = {
   appName?: string;
+  logoSrc?: string;
   menuLabel?: string;
   navItems?: NavItem[];
   activeIndex?: number;
@@ -307,7 +308,11 @@ export default function HeroFluidDashboard({
                 className="flex size-full overflow-hidden rounded-xl border border-foreground/10 bg-background/95 text-foreground"
               >
                 <div className="hidden w-[15rem] shrink-0 flex-col border-r border-foreground/10 p-4 lg:flex">
-                  {d.appName && (
+                  {d.logoSrc ? (
+                    <div className="flex items-center px-2 pt-2">
+                      <img src={d.logoSrc} alt={d.appName ?? "Logo"} className="h-6 w-auto max-w-[10rem] object-contain" />
+                    </div>
+                  ) : d.appName ? (
                     <div className="flex items-center gap-2 px-2 pt-2">
                       <svg aria-hidden="true" viewBox="0 0 20 20" className="size-4 fill-current">
                         <rect x="1" y="1" width="7.5" height="7.5" rx="1.5" />
@@ -316,7 +321,7 @@ export default function HeroFluidDashboard({
                       </svg>
                       <p className="text-[length:var(--text-body-lg)] font-medium leading-none tracking-[-0.03em]">{d.appName}</p>
                     </div>
-                  )}
+                  ) : null}
                   {d.menuLabel && <p className="mt-7 px-2 text-[length:var(--text-label)] text-muted-foreground">{d.menuLabel}</p>}
                   {nav.length > 0 && (
                     <div className="mt-2 flex flex-col gap-0.5">

@@ -68,7 +68,7 @@ export default function FooterSubscribeWordmark({
           <motion.div {...rise(0)} className="max-w-[26rem]">
             <a href="#" aria-label={brand} className="flex items-center gap-3 text-foreground">
               {logoSrc ? (
-                <img src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[2.5rem] w-auto max-w-[14rem] object-contain" />
+                <img src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[3rem] w-auto max-w-[16rem] object-contain" />
               ) : (
                 <>
                   <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-white text-black">

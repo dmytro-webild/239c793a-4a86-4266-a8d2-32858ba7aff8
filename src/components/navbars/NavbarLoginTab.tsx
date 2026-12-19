@@ -79,7 +79,7 @@ export default function NavbarLoginTab({
           >
             <a href="#" aria-label={brand} className="flex shrink-0 items-center gap-2 text-foreground">
               {logoSrc ? (
-                <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[2rem] w-auto max-w-[10rem] object-contain" />
+                <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[2.5rem] w-auto max-w-[12rem] object-contain" />
               ) : (
                 <>
                   {mark}
