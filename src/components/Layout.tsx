@@ -99,23 +99,6 @@ export default function Layout() {
                   href: "#contact"
                 }
               ]
-            },
-            {
-              title: "Legal",
-              links: [
-                {
-                  text: "Privacy Policy",
-                  href: "#"
-                },
-                {
-                  text: "Terms of Service",
-                  href: "#"
-                },
-                {
-                  text: "Security",
-                  href: "#"
-                }
-              ]
             }
           ]}
           socials={[
