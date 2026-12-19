@@ -488,6 +488,10 @@ export default function HomePage() {
           description="Quick answers to help you understand our website construction process and technical workflow."
           items={[
             {
+              question: "Why choose a website?",
+              answer: "A custom website establishes your brand's credibility, operates 24/7 to capture leads, and gives you complete control over your digital presence and customer experience."
+            },
+            {
               question: "How long does a typical build take?",
               answer: "Small projects can take 2-4 weeks, while complex platforms may require 2-3 months depending on scope."
             },
