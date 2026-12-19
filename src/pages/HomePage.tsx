@@ -1,6 +1,5 @@
 import HeroFluidDashboard from "@/components/sections/hero/HeroFluidDashboard";
 import ProcessFluidSteps from "@/components/sections/features/ProcessFluidSteps";
-import IntegrationsTileGrid from "@/components/sections/features/IntegrationsTileGrid";
 import FaqStickyAccordion from "@/components/sections/faq/FaqStickyAccordion";
 import ContactFluidForm from "@/components/sections/contact/ContactFluidForm";
 
@@ -18,8 +17,8 @@ export default function HomePage() {
             href: "#contact"
           }}
           secondaryButton={{
-            text: "View Work",
-            href: "#integrations"
+            text: "Our Process",
+            href: "#process"
           }}
           variant="board"
           dashboard={{
@@ -300,81 +299,6 @@ export default function HomePage() {
                 primary: "Launch website",
                 secondary: "Preview"
               }
-            }
-          ]}
-        />
-      </div>
-
-      <div id="integrations" data-webild-section="IntegrationsTileGrid" data-webild-section-id="IntegrationsTileGrid-1" data-section="integrations">
-        <IntegrationsTileGrid
-          label="Recent Projects"
-          title="Selected Works built for performance and growth."
-          mutedTitle="performance and growth."
-          description="A curated collection of web projects and custom web solutions we have brought to life for ambitious clients."
-          button={{
-            text: "Start Your Project",
-            href: "#contact"
-          }}
-          items={[
-            {
-              name: "Tech Platform",
-              category: "Dashboard UI",
-              icon: "LayoutDashboard"
-            },
-            {
-              name: "Retail Store",
-              category: "E-Commerce",
-              icon: "ShoppingCart"
-            },
-            {
-              name: "Travel App",
-              category: "Booking UI",
-              icon: "Globe"
-            },
-            {
-              name: "Agency Site",
-              category: "Portfolio Case",
-              icon: "Briefcase"
-            },
-            {
-              name: "Finance Tool",
-              category: "Analytics Board",
-              icon: "BarChart2"
-            },
-            {
-              name: "Fitness App",
-              category: "Bento Grid UI",
-              icon: "Smartphone"
-            },
-            {
-              name: "Cloud Service",
-              category: "Architecture",
-              icon: "Cloud"
-            },
-            {
-              name: "SaaS Portal",
-              category: "Web Application",
-              icon: "Code2"
-            },
-            {
-              name: "Media Network",
-              category: "Content Hub",
-              icon: "Layers"
-            },
-            {
-              name: "Logistics Hub",
-              category: "Operations UI",
-              icon: "Server"
-            },
-            {
-              name: "Security Suite",
-              category: "Enterprise Web",
-              icon: "Shield"
-            },
-            {
-              name: "AI Interface",
-              category: "Interactive App",
-              icon: "Zap"
             }
           ]}
         />

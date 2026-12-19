@@ -24,7 +24,7 @@ type FooterSubscribeWordmarkProps = {
 };
 
 const DEFAULT_COLUMNS: Column[] = [
-  { title: "Product", links: [{ text: "Overview", href: "#" }, { text: "Insights", href: "#" }, { text: "Integrations", href: "#integrations" }, { text: "Pricing", href: "#pricing" }] },
+  { title: "Product", links: [{ text: "Overview", href: "#" }, { text: "Insights", href: "#" }, { text: "Pricing", href: "#pricing" }] },
   { title: "Company", links: [{ text: "About", href: "#" }, { text: "Process", href: "#process" }, { text: "Careers", href: "#" }, { text: "Contact", href: "#contact" }] },
   { title: "Resources", links: [{ text: "Guides", href: "#blog" }, { text: "Changelog", href: "#" }, { text: "Help center", href: "#faq" }, { text: "Status", href: "#" }] },
 ];

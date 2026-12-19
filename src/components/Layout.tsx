@@ -15,10 +15,6 @@ export default function Layout() {
               href: "#process"
             },
             {
-              name: "Selected Works",
-              href: "#integrations"
-            },
-            {
               name: "FAQ",
               href: "#faq"
             }
@@ -55,10 +51,6 @@ export default function Layout() {
                   href: "#process"
                 },
                 {
-                  text: "Selected Works",
-                  href: "#integrations"
-                },
-                {
                   text: "Strategy & Architecture",
                   href: "#process"
                 }
@@ -87,10 +79,6 @@ export default function Layout() {
                 {
                   text: "Development Insights",
                   href: "#process"
-                },
-                {
-                  text: "Featured Projects",
-                  href: "#integrations"
                 },
                 {
                   text: "Client FAQ",
