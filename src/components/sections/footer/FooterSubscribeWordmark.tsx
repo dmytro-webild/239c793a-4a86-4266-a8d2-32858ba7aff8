@@ -11,6 +11,7 @@ type Column = { title: string; links: Link[] };
 type FooterSubscribeWordmarkProps = {
   brand?: string;
   logoSrc?: string;
+  bottomImageSrc?: string;
   description?: string;
   phone?: string;
   subscribe?: { placeholder?: string; button?: string };
@@ -32,6 +33,7 @@ const DEFAULT_COLUMNS: Column[] = [
 export default function FooterSubscribeWordmark({
   brand = "Veyra",
   logoSrc,
+  bottomImageSrc,
   description = "One calm view of your money, built for small teams.",
   phone = "817-565-7275",
   subscribe = { placeholder: "you@company.com", button: "Subscribe" },
@@ -39,7 +41,7 @@ export default function FooterSubscribeWordmark({
   sendingText = "Sending...",
   errorText = "Not sent, please try again",
   columns = DEFAULT_COLUMNS,
-  socials = [{ text: "Dribbble", href: "#" }, ],
+  socials = [{ text: "Dribbble", href: "#" }],
   copyright = "© 2026 Veyra. All rights reserved.",
   className = "",
 }: FooterSubscribeWordmarkProps) {
@@ -49,6 +51,7 @@ export default function FooterSubscribeWordmark({
   const form = useSiteForm();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end end"] });
   const wordY = useTransform(scrollYProgress, [0, 1], ["30%", "22%"]);
+  const imageY = useTransform(scrollYProgress, [0, 1], ["10%", "0%"]);
 
   const rise = (i: number) => ({
     initial: reduce ? false : { opacity: 0, y: 16 },
@@ -150,14 +153,25 @@ export default function FooterSubscribeWordmark({
         </motion.div>
       </div>
 
-      <div aria-hidden="true" className="relative mt-[clamp(1rem,3vw,3rem)] flex h-[18vw] justify-center overflow-hidden">
-        <motion.p
-          style={reduce ? { y: "22%" } : { y: wordY }}
-          className="whitespace-nowrap text-[length:26vw] font-medium leading-[0.8] tracking-[-0.06em] text-foreground/[0.07] will-change-transform"
-        >
-          {brand}
-        </motion.p>
-      </div>
+      {bottomImageSrc ? (
+        <div className="relative mt-[clamp(2rem,4vw,4rem)] flex justify-center overflow-hidden px-4 pb-4">
+          <motion.img
+            src={bottomImageSrc}
+            alt={brand}
+            style={reduce ? { y: "0%" } : { y: imageY }}
+            className="w-full max-w-[46rem] h-auto object-contain will-change-transform rounded-xl"
+          />
+        </div>
+      ) : (
+        <div aria-hidden="true" className="relative mt-[clamp(1rem,3vw,3rem)] flex h-[18vw] justify-center overflow-hidden">
+          <motion.p
+            style={reduce ? { y: "22%" } : { y: wordY }}
+            className="whitespace-nowrap text-[length:26vw] font-medium leading-[0.8] tracking-[-0.06em] text-foreground/[0.07] will-change-transform"
+          >
+            {brand}
+          </motion.p>
+        </div>
+      )}
     </section>
   );
 }
