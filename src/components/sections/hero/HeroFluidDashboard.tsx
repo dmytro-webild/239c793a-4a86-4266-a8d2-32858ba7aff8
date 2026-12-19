@@ -1,4 +1,5 @@
 import { useEffect, useRef, type CSSProperties } from "react";
+import ButtonExpand from "@/components/buttons/ButtonExpand";
 import { animate, motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform, type MotionStyle } from "motion/react";
 import {
   ArrowLeftRight,
@@ -268,14 +269,14 @@ export default function HeroFluidDashboard({
           {(primaryButton || secondaryButton) && (
             <motion.div {...rise(3)} className="mt-8 flex flex-wrap gap-3">
               {primaryButton && (
-                <a href={primaryButton.href} className="btn-primary">
-                  <p>{primaryButton.text}</p>
-                </a>
+                <ButtonExpand href={primaryButton.href} variant="primary">
+                  {primaryButton.text}
+                </ButtonExpand>
               )}
               {secondaryButton && (
-                <a href={secondaryButton.href} className="btn-secondary">
-                  <p>{secondaryButton.text}</p>
-                </a>
+                <ButtonExpand href={secondaryButton.href} variant="secondary">
+                  {secondaryButton.text}
+                </ButtonExpand>
               )}
             </motion.div>
           )}
@@ -362,9 +363,11 @@ export default function HeroFluidDashboard({
                       )}
                       {d.promo.text && <p className="mt-3 text-[length:var(--text-label)] leading-[1.45] text-muted-foreground">{d.promo.text}</p>}
                       {d.promo.button && (
-                        <a href={d.promo.button.href} tabIndex={-1} className="mt-3 flex h-9 items-center justify-center whitespace-nowrap rounded-lg bg-foreground px-3 text-background">
-                          <p className="text-[length:var(--text-small)] font-medium">{d.promo.button.text}</p>
-                        </a>
+                        <div className="mt-3">
+                          <ButtonExpand href={d.promo.button.href} variant="primary" className="w-full">
+                            {d.promo.button.text}
+                          </ButtonExpand>
+                        </div>
                       )}
                     </motion.div>
                   )}

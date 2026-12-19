@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import { motion, useInView, useReducedMotion } from "motion/react";
-import { ArrowRight, Sparkle } from "lucide-react";
+import ButtonExpand from "@/components/buttons/ButtonExpand";
+import { Sparkle } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import FluidPanel from "@/components/kit/FluidPanel";
@@ -137,10 +138,9 @@ export default function MetricsSparkTiles({
               )}
               {primaryButton && (
                 <motion.div {...follow(0.18)} className="mt-6">
-                  <a href={primaryButton.href} className="btn-primary">
+                  <ButtonExpand href={primaryButton.href} variant="primary">
                     {primaryButton.text}
-                    <ArrowRight aria-hidden="true" size={14} />
-                  </a>
+                  </ButtonExpand>
                 </motion.div>
               )}
             </div>

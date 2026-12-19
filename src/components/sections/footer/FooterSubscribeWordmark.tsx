@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
+import ButtonExpand from "@/components/buttons/ButtonExpand";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import { useSiteForm } from "@/components/kit/submitForm";
 
@@ -92,9 +93,9 @@ export default function FooterSubscribeWordmark({
                 placeholder={subscribe.placeholder}
                 className="min-w-0 flex-1 bg-transparent px-3 text-[length:var(--text-small)] text-foreground outline-none placeholder:text-muted-foreground"
               />
-              <button type="submit" disabled={form.sent || form.sending} aria-live="polite" className="shrink-0 whitespace-nowrap bg-primary px-4 text-[length:var(--text-small)] font-medium text-primary-foreground transition-colors hover:bg-primary/90">
+              <ButtonExpand type="submit" disabled={form.sent || form.sending} variant="primary" className="shrink-0">
                 {form.sent ? successText : form.sending ? sendingText : form.failed ? errorText : subscribe.button}
-              </button>
+              </ButtonExpand>
             </form>
           </motion.div>
 
