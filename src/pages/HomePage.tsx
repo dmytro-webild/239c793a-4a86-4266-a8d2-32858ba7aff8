@@ -17,7 +17,7 @@ export default function HomePage() {
             href: "#contact"
           }}
           secondaryButton={{
-            text: "Our Process",
+            text: "How It Works",
             href: "#process"
           }}
           variant="board"
@@ -170,134 +170,134 @@ export default function HomePage() {
       <div id="process" data-webild-section="ProcessFluidSteps" data-webild-section-id="ProcessFluidSteps-1" data-section="process">
         <ProcessFluidSteps
           tag="Our Approach"
-          title="Strategy-First Development for Web Success"
-          mutedTitle="for Web Success"
-          description="We bridge the gap between creative design and technical precision. Every project starts with a deep dive into your business goals to ensure measurable results."
+          title="How a Custom Website Works for Your Business"
+          mutedTitle="for Your Business"
+          description="A custom website isn't just a static digital brochure. It acts as your 24/7 sales engine—attracting local traffic, building client trust, and capturing high-intent leads."
           items={[
             {
-              title: "Discovery and research",
-              description: "Analyzing your target market and technical requirements to define clear website project objectives.",
+              title: "24/7 Digital Storefront & Credibility",
+              description: "Your website works around the clock, providing prospective clients with clear answers, service details, and immediate confidence when searching for your business online.",
               ui: {
                 kind: "connect",
                 variant: "hub",
                 sources: [
                   {
-                    label: "Brief",
+                    label: "Google Search",
+                    icon: "cloud"
+                  },
+                  {
+                    label: "Brand Trust",
                     icon: "file"
                   },
                   {
-                    label: "Metrics",
-                    icon: "chart"
-                  },
-                  {
-                    label: "Audience",
+                    label: "Local Traffic",
                     icon: "users"
                   }
                 ]
               }
             },
             {
-              title: "Architecture and wireframes",
-              description: "Mapping out user flows, layout structures, and high-contrast UI assets for seamless navigation.",
+              title: "Seamless Lead & Inquiry Capture",
+              description: "Turn passive website visitors into active leads through easy-to-use contact forms, direct click-to-call links, and frictionless call-to-action buttons.",
+              ui: {
+                kind: "approve",
+                variant: "chat",
+                title: "New Customer Inquiry",
+                badge: "Instant",
+                tasks: [
+                  "Inquiry submitted",
+                  "Details captured",
+                  "Team notified"
+                ],
+                primary: "View Inquiry",
+                secondary: "Respond"
+              }
+            },
+            {
+              title: "Highlighting Proof & Customer Reviews",
+              description: "Showcase completed projects, glowing customer reviews, and key service offerings to show clients exactly why they should choose you.",
               ui: {
                 kind: "ranked",
                 variant: "list",
-                title: "Site priorities",
-                badge: "Stage 1",
+                title: "Trust Drivers",
+                badge: "Impact",
                 rows: [
                   {
-                    label: "User experience",
-                    value: 0.95
+                    label: "Customer reviews & proof",
+                    value: 0.98
                   },
                   {
-                    label: "Site architecture",
-                    value: 0.85
+                    label: "Portfolio & results",
+                    value: 0.94
                   },
                   {
-                    label: "Speed target",
-                    value: 0.75
+                    label: "Clear service details",
+                    value: 0.89
                   }
                 ]
               }
             },
             {
-              title: "Custom web design",
-              description: "Crafting modern visual identities, dark aesthetic components, and responsive interface design.",
-              ui: {
-                kind: "approve",
-                variant: "chat",
-                title: "Design review",
-                badge: "Stage 2",
-                tasks: [
-                  "Brand UI kit",
-                  "Layout mockups",
-                  "Design tokens"
-                ],
-                primary: "Approve designs",
-                secondary: "Revise"
-              }
-            },
-            {
-              title: "Scalable technical build",
-              description: "Writing clean, secure code optimized for rapid page load speeds and seamless integration.",
+              title: "Automating Inquiry Routing & Sync",
+              description: "Submissions flow directly into your inbox or CRM, saving time on admin work so you can focus on serving your clients.",
               ui: {
                 kind: "connect",
                 variant: "hub",
                 sources: [
                   {
-                    label: "Codebase",
-                    icon: "file"
+                    label: "Form Submissions",
+                    icon: "inbox"
                   },
                   {
-                    label: "Hosting",
-                    icon: "cloud"
+                    label: "Direct Email",
+                    icon: "mail"
                   },
                   {
-                    label: "Database",
-                    icon: "database"
+                    label: "Calendar Booking",
+                    icon: "calendar"
                   }
                 ]
               }
             },
             {
-              title: "QA and performance audit",
-              description: "Auditing accessibility, cross-browser support, and SEO performance before live launch.",
+              title: "Optimized Speed & Mobile Experience",
+              description: "Fast loading and responsive layout ensure visitors stay on your site and convert into paying customers.",
               ui: {
                 kind: "ranked",
                 variant: "list",
-                title: "Audit score",
-                badge: "Stage 3",
+                title: "Mobile Performance",
+                badge: "Live Score",
                 rows: [
                   {
-                    label: "Core Web Vitals",
-                    value: 0.98
+                    label: "Mobile responsiveness",
+                    value: 0.99
                   },
                   {
-                    label: "SEO readiness",
-                    value: 0.95
+                    label: "Page load speed",
+                    value: 0.96
                   },
                   {
-                    label: "Accessibility",
-                    value: 0.92
+                    label: "SEO visibility",
+                    value: 0.94
                   }
                 ]
               }
             },
             {
-              title: "Launch and optimization",
-              description: "Deploying your new web build with real-time analytics to drive measurable business growth.",
+              title: "Managed Updates & Stress-Free Hosting",
+              description: "Continuous hosting management, security updates, and flexible content edits mean your website keeps performing as your business scales.",
               ui: {
                 kind: "approve",
                 variant: "checklist",
-                title: "Go-live checklist",
-                badge: "Final",
+                title: "Managed Platform",
+                badge: "Active",
                 tasks: [
-                  "DNS routing",
-                  "Analytics setup",
-                  "Final launch"
+                  "Secure SSL & Hosting",
+                  "Routine performance check",
+                  "On-demand content edits"
                 ],
-                primary: "Launch website",
-                secondary: "Preview"
+                primary: "System Online",
+                secondary: "Details"
               }
             }
           ]}
@@ -308,8 +308,8 @@ export default function HomePage() {
         <FaqStickyAccordion
           label="Help Center"
           title="FAQ's"
-          mutedTitle="About Our Process"
-          description="Quick answers to help you understand our website construction process and technical workflow."
+          mutedTitle="About Your Website"
+          description="Quick answers to help you understand how a custom website built by Olive Digital works for your business."
           items={[
             {
               question: "Why choose a website?",

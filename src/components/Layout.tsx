@@ -11,7 +11,7 @@ export default function Layout() {
           logoSrc="https://storage.googleapis.com/webild/users/user_3NfkjCMDh84sHEDJ6xYFImC7sCZ/uploaded-1797649154869-azdm0xq3.png"
           navItems={[
             {
-              name: "Process",
+              name: "How It Works",
               href: "#process"
             },
             {
